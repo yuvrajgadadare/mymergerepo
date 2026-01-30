@@ -1,0 +1,41 @@
+users
+	user_id
+	user_name
+	email_address unique not null
+	gender
+	mobile_number
+	birth_date
+	city
+	password
+
+
+tbluser_blogs
+	blog_id
+	user_id(FK)
+	blog_title
+	blog_posted_date
+	blog_description
+	blog_file
+
+tblblog_comments
+	comment_id
+	blog_id(FK)
+	user_id(FK)
+	comment_date
+	comment_message
+	
+
+create user registration with auto generated password. After registration send email with email address & password to the user.
+
+=>user can login by mailed email address & password
+=>If login success then show all the blogs post by logged in user as well as all other users
+=> User can add his/her own blog
+=> User can comment on any others blog
+=> user can see the comments of any blog
+
+
+-> Use , core apis with JWT, layout, partial views, bootstrap, javascript,
+-> Dependency Injection
+
+
+
